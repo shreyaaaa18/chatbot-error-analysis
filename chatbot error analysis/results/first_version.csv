@@ -1,0 +1,101 @@
+﻿question,right_topic,bot_topic,result,cause
+what do i have to do to make a consumer compoaint,complaint,complaint,right,
+wannaclose a pro account,delete_account,switch_account,wrong,Similar topics mixed up
+hlp seeing ur money back guarantee,check_refund_policy,check_refund_policy,right,
+need help using the premium account,switch_account,switch_account,right,
+help me to file a complaint against your organization,complaint,complaint,right,
+how do i obtain a restitution of money,get_refund,check_refund_policy,wrong,Different words
+"I have got to check when will my parcel arrive, I need help",delivery_period,review,wrong,Different words
+I expect a reufnd of 50 euros,track_refund,check_cancellation_fee,wrong,Spelling mistake
+I don't know what to do to submit the new delivery address,set_up_shipping_address,delivery_period,wrong,Similar topics mixed up
+see at what time I can get in touch with customer support,contact_customer_service,contact_customer_service,right,
+how could I see how soon can I expect my order?,delivery_period,cancel_order,wrong,Different words
+i dont want ordr 12345 could uhelp me cancel it,cancel_order,cancel_order,right,
+i dont know what i need to do to delete a standard account,delete_account,delete_account,right,
+need assistance to restore my user account PIN code,recover_password,switch_account,wrong,Different words
+add product to purchase 12345,change_order,set_up_shipping_address,wrong,Similar topics mixed up
+I call to see when my package is going to arrive,delivery_period,no answer,wrong,Different words
+how canI change order 12345?,change_order,change_order,right,
+can you give me information about receiving your newsletter?,newsletter_subscription,newsletter_subscription,right,
+i have lost my account access key where can i recover it,recover_password,switch_account,wrong,Different words
+I need assistance to file a reclamation against your company,complaint,no answer,wrong,Different words
+assistance to speak with an agent,contact_human_agent,contact_human_agent,right,
+i have got to get in touch with customer support help me,contact_customer_service,contact_customer_service,right,
+want help to check the restitution status,track_refund,review,wrong,Similar topics mixed up
+check my bill from Anna Smith,check_invoice,registration_problems,wrong,Different words
+there are errors setting up my secondary delivery address,set_up_shipping_address,delivery_period,wrong,Similar topics mixed up
+what do I need to do to contact an operator?,contact_human_agent,contact_customer_service,wrong,Different words
+need help seeing how soon can i expect my package,delivery_period,review,wrong,Different words
+"I can't remember the PIN of my user, help restoring it",recover_password,review,wrong,Different words
+assistance to check what payment methods you accept,check_payment_methods,payment_issue,wrong,Similar topics mixed up
+my delivery address has changed correct it,change_shipping_address,delivery_period,wrong,Similar topics mixed up
+problems setting the shipping address up,set_up_shipping_address,change_shipping_address,wrong,Similar topics mixed up
+how can i notify of errors with a sign-up,registration_problems,create_account,wrong,Different words
+I need help locating my invoices from Anna Smith,check_invoice,get_invoice,wrong,Similar topics mixed up
+i try to speak with customer support,contact_customer_service,contact_customer_service,right,
+"I am looking for the shipping periods, I need assistance",delivery_period,change_shipping_address,wrong,Different words
+I have to buy a product,place_order,check_refund_policy,wrong,Similar topics mixed up
+I am trying to check what hours I can reach customer support,contact_customer_service,contact_customer_service,right,
+"I need to see if there are any news on the refund, help me",track_refund,track_refund,right,
+where do i file an customer claim against ur business,complaint,contact_customer_service,wrong,Different words
+I don't know how I can make a claim against your business,complaint,complaint,right,
+"I cannot afford my last item, how can I cancel the order?",cancel_order,cancel_order,right,
+I need help retrieving my account access key,recover_password,switch_account,wrong,Different words
+"I have to see the ETA of order 12345, how to do it?",track_order,cancel_order,wrong,Similar topics mixed up
+want assistance to check in what casew can I request refunds,check_refund_policy,get_refund,wrong,Similar topics mixed up
+could I see in what situations can I ask for refunds?,check_refund_policy,track_refund,wrong,Similar topics mixed up
+can youshow me what hours I can contact customer support?,contact_customer_service,contact_customer_service,right,
+"I have to see the methods for shipment, I need assistance",delivery_options,check_payment_methods,wrong,Different words
+what do I need to do to switch to the standard account?,switch_account,switch_account,right,
+can you help me to check how soon can I expect the package?,delivery_period,review,wrong,Different words
+can ya help me check order 12345 current status,track_order,track_order,right,
+wanna lodge a consumer reclamation against ur company,complaint,no answer,wrong,Different words
+what do i have to do to list ur accepted payment methods,check_payment_methods,check_payment_methods,right,
+i want assistance to submit a shipping address,set_up_shipping_address,change_shipping_address,wrong,Similar topics mixed up
+i have to close my pro account,delete_account,switch_account,wrong,Similar topics mixed up
+how do I subscribe to the corporate newsletter?,newsletter_subscription,newsletter_subscription,right,
+can you tell me moreabout editing the delivery address?,change_shipping_address,delivery_period,wrong,Similar topics mixed up
+getting invoices from eight months ago,get_invoice,get_invoice,right,
+"I need to check the cancellation penalties, can you help me?",check_cancellation_fee,check_cancellation_fee,right,
+assistance to inform of registration problems,registration_problems,registration_problems,right,
+can you help me to see what shipment options I have?,delivery_options,delivery_options,right,
+i have to check in which cases can i request refunds,check_refund_policy,get_refund,wrong,Similar topics mixed up
+I don't know how to lodge a consumer claim,complaint,no answer,wrong,Different words
+need to modify my delivery addrexs how do i do it,change_shipping_address,delivery_period,wrong,Different words
+need help to list your available payment modalities,check_payment_methods,payment_issue,wrong,Similar topics mixed up
+where can i inform of an issue with an signup,registration_problems,no answer,wrong,Different words
+"I cannot open an account, I have to inform of a signup issue",registration_problems,switch_account,wrong,Different words
+how do i change an item of order 12345,change_order,change_order,right,
+get invoices from December,get_invoice,get_invoice,right,
+is there a way to submit some feedback about a product?,review,review,right,
+I have a problem with the deletion of a premium account,delete_account,switch_account,wrong,Similar topics mixed up
+I need to see your refund policy,check_refund_policy,check_refund_policy,right,
+i dont know what i have to do to speak to an operator,contact_human_agent,no answer,wrong,Different words
+pudate platinum account,edit_account,switch_account,wrong,Similar topics mixed up
+"I chose a wrong address by mistake, I want to modify it",change_shipping_address,set_up_shipping_address,wrong,Similar topics mixed up
+"I have paid 50 euros for an item, help to receive my money back",get_refund,check_refund_policy,wrong,Different words
+support entering the new delivery address,set_up_shipping_address,delivery_period,wrong,Similar topics mixed up
+i want assistance to obtain rebates,get_refund,no answer,wrong,Different words
+I need help chatting with an operator,contact_human_agent,review,wrong,Different words
+modify data on standard account,edit_account,delete_account,wrong,Similar topics mixed up
+erorr submitting the new shipping address,set_up_shipping_address,set_up_shipping_address,right,
+"I want to download the invoice from Anna Smith, help me",get_invoice,get_invoice,right,
+I don't know what to do to inform of errors with payment,payment_issue,payment_issue,right,
+how can I inform of a trouble with payments?,payment_issue,payment_issue,right,
+assistance using the premium account,switch_account,switch_account,right,
+I don't know how to change a item of purchase 12345,change_order,change_order,right,
+I want assistance to reset my pwd,recover_password,no answer,wrong,Different words
+how do I talk to somebody?,contact_human_agent,contact_human_agent,right,
+what do i need to do to inform of problems wiht payment,payment_issue,payment_issue,right,
+i expect an refund of 50 euros dollars was it processed,track_refund,track_refund,right,
+can i speak with a humanagent,contact_human_agent,no answer,wrong,Different words
+"I want to check the payment modalities, I need help",check_payment_methods,payment_issue,wrong,Similar topics mixed up
+"I have got to talk to a person, how can I do it?",contact_human_agent,contact_human_agent,right,
+I want to check what methods for delivery you offer,delivery_options,delivery_options,right,
+how do I retrieve the password of my user profile?,recover_password,recover_password,right,
+know if there is anything new on my rebate,track_refund,set_up_shipping_address,wrong,Different words
+"I don't make use of my premium account, help to delete it",delete_account,delete_account,right,
+changing information on gold account,edit_account,switch_account,wrong,Similar topics mixed up
+want assistance trying to change thd address,change_shipping_address,change_shipping_address,right,
+how can i give a quick lookat my bill #37777,check_invoice,no answer,wrong,Different words
+I need help canceling my subscription to the newsletter,newsletter_subscription,newsletter_subscription,right,
